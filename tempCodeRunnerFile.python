@@ -1,0 +1,45 @@
+# print("Hello World!")
+
+# name="Aryan"
+# print("Hello my name is", name)
+
+# a=12
+# b=4
+# print(a+b)
+# print(a-b)
+# print(a*b)
+# print(a/b)
+
+# choice = int(input("Enter a number:"))
+# if choice%2==0:
+#     print("Even value")
+# else:
+#     print("Odd value")
+
+# num = int(input("Enter a number:"))
+# square = num * num
+# print("Square will be:",square)
+# cube = num*num*num
+# print("cube will be:",cube)
+
+# cel = float(input("Enter the celsius value:"))
+# fah = cel * 9/5 + 32
+# print("Fahrenheit value will be:",fah)
+
+# choice = int(input("Enter a number:"))
+# choice1 = int(input("Enter another number:"))
+
+# if choice>choice1:
+#     print("First number is greater:",choice)
+# else:
+#     print("Second number is greater:",choice1)
+
+a = int(input("Enter a number:"))
+b = int(input("Enter another number:"))
+
+a,b = b,a
+print("Before swapping a:",b)
+print("Before swapping b:",a)
+
+print("After swapping a:",a)
+print("After swapping b:",b)
